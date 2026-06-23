@@ -1,0 +1,1 @@
+Boa parte do trabalho de um desenvolvedor acontece antes de qualquer linha de código ser escrita: lendo documentos, conversando com outras pessoas, entendendo o contexto de um problema e pensando em como resolvê-lo.
