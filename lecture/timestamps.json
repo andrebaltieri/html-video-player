@@ -1,0 +1,2349 @@
+{
+  "text": "Vamos aprender agora a criar uma classe com SwiftUI. Tudo começa com a diretiva import SwiftUI. Depois, definimos uma estrutura com a palavra struct. Neste caso, seu nome será circleImage. Fazemos a herança da view utilizando dois pontos. Em seguida, abrimos e fechamos chaves. Isto define um escopo. Definir um escopo significa que tudo o que executamos entre as chaves só existe ali. Igual o famoso ditado, o que acontece em Vegas, fica em Vegas. Movendo adiante, definimos uma variável chamada body. Ela vai receber o conteúdo da nossa view. As variáveis no Swift são definidas utilizando a palavra reservada var. Neste caso, a herança é feita com uma palavra reservada diferente, a script. Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under Under que pega essa imagem e a recorta, clipe, usando a forma que você passar como argumento, que neste caso é um círculo, circle. Tudo o que estiver fora do círculo fica invisível, transparente. Parabéns! Você criou sua primeira classe no Swift!",
+  "segments": [
+    {
+      "words": [
+        {
+          "text": "Vamos",
+          "start": 0.0,
+          "end": 0.48,
+          "confidence": 0.9873
+        },
+        {
+          "text": "aprender",
+          "start": 0.48,
+          "end": 1.02,
+          "confidence": 0.9976
+        },
+        {
+          "text": "agora",
+          "start": 1.02,
+          "end": 1.62,
+          "confidence": 0.9912
+        },
+        {
+          "text": "a",
+          "start": 1.62,
+          "end": 2.0,
+          "confidence": 0.9941
+        },
+        {
+          "text": "criar",
+          "start": 2.0,
+          "end": 2.44,
+          "confidence": 0.9961
+        },
+        {
+          "text": "uma",
+          "start": 2.44,
+          "end": 2.68,
+          "confidence": 0.999
+        },
+        {
+          "text": "classe",
+          "start": 2.68,
+          "end": 3.1,
+          "confidence": 0.9956
+        },
+        {
+          "text": "com",
+          "start": 3.1,
+          "end": 3.4,
+          "confidence": 0.998
+        },
+        {
+          "text": "SwiftUI.",
+          "start": 3.4,
+          "end": 4.22,
+          "confidence": 0.9844
+        }
+      ]
+    },
+    {
+      "words": [
+        {
+          "text": "Tudo",
+          "start": 4.74,
+          "end": 5.54,
+          "confidence": 0.9995
+        },
+        {
+          "text": "começa",
+          "start": 5.54,
+          "end": 5.98,
+          "confidence": 0.9995
+        },
+        {
+          "text": "com",
+          "start": 5.98,
+          "end": 6.28,
+          "confidence": 0.999
+        },
+        {
+          "text": "a",
+          "start": 6.28,
+          "end": 6.4,
+          "confidence": 0.9995
+        },
+        {
+          "text": "diretiva",
+          "start": 6.4,
+          "end": 7.02,
+          "confidence": 0.9985
+        },
+        {
+          "text": "import",
+          "start": 7.02,
+          "end": 7.42,
+          "confidence": 0.6387
+        },
+        {
+          "text": "SwiftUI.",
+          "start": 7.42,
+          "end": 8.64,
+          "confidence": 0.9629
+        }
+      ]
+    },
+    {
+      "words": [
+        {
+          "text": "Depois,",
+          "start": 9.44,
+          "end": 9.84,
+          "confidence": 1.0
+        },
+        {
+          "text": "definimos",
+          "start": 10.06,
+          "end": 10.72,
+          "confidence": 1.0
+        },
+        {
+          "text": "uma",
+          "start": 10.72,
+          "end": 10.92,
+          "confidence": 1.0
+        },
+        {
+          "text": "estrutura",
+          "start": 10.92,
+          "end": 11.68,
+          "confidence": 1.0
+        },
+        {
+          "text": "com",
+          "start": 11.68,
+          "end": 11.82,
+          "confidence": 1.0
+        },
+        {
+          "text": "a",
+          "start": 11.82,
+          "end": 11.94,
+          "confidence": 1.0
+        },
+        {
+          "text": "palavra",
+          "start": 11.94,
+          "end": 12.3,
+          "confidence": 1.0
+        },
+        {
+          "text": "struct.",
+          "start": 12.3,
+          "end": 12.8,
+          "confidence": 0.9932
+        }
+      ]
+    },
+    {
+      "words": [
+        {
+          "text": "Neste",
+          "start": 13.72,
+          "end": 14.12,
+          "confidence": 1.0
+        },
+        {
+          "text": "caso,",
+          "start": 14.12,
+          "end": 14.56,
+          "confidence": 1.0
+        },
+        {
+          "text": "seu",
+          "start": 14.62,
+          "end": 14.94,
+          "confidence": 1.0
+        },
+        {
+          "text": "nome",
+          "start": 14.94,
+          "end": 15.18,
+          "confidence": 1.0
+        },
+        {
+          "text": "será",
+          "start": 15.18,
+          "end": 15.46,
+          "confidence": 1.0
+        },
+        {
+          "text": "circleImage.",
+          "start": 15.46,
+          "end": 16.82,
+          "confidence": 0.8394
+        }
+      ]
+    },
+    {
+      "words": [
+        {
+          "text": "Fazemos",
+          "start": 17.5,
+          "end": 18.3,
+          "confidence": 1.0
+        },
+        {
+          "text": "a",
+          "start": 18.3,
+          "end": 18.44,
+          "confidence": 1.0
+        },
+        {
+          "text": "herança",
+          "start": 18.44,
+          "end": 18.84,
+          "confidence": 1.0
+        },
+        {
+          "text": "da",
+          "start": 18.84,
+          "end": 19.0,
+          "confidence": 1.0
+        },
+        {
+          "text": "view",
+          "start": 19.0,
+          "end": 19.28,
+          "confidence": 0.8867
+        },
+        {
+          "text": "utilizando",
+          "start": 19.28,
+          "end": 20.04,
+          "confidence": 0.999
+        },
+        {
+          "text": "dois",
+          "start": 20.04,
+          "end": 20.36,
+          "confidence": 1.0
+        },
+        {
+          "text": "pontos.",
+          "start": 20.36,
+          "end": 20.74,
+          "confidence": 1.0
+        }
+      ]
+    },
+    {
+      "words": [
+        {
+          "text": "Em",
+          "start": 21.58,
+          "end": 21.98,
+          "confidence": 1.0
+        },
+        {
+          "text": "seguida,",
+          "start": 21.98,
+          "end": 22.42,
+          "confidence": 1.0
+        },
+        {
+          "text": "abrimos",
+          "start": 22.48,
+          "end": 23.26,
+          "confidence": 1.0
+        },
+        {
+          "text": "e",
+          "start": 23.26,
+          "end": 23.36,
+          "confidence": 1.0
+        },
+        {
+          "text": "fechamos",
+          "start": 23.36,
+          "end": 23.84,
+          "confidence": 1.0
+        },
+        {
+          "text": "chaves.",
+          "start": 23.84,
+          "end": 24.32,
+          "confidence": 1.0
+        }
+      ]
+    },
+    {
+      "words": [
+        {
+          "text": "Isto",
+          "start": 24.46,
+          "end": 25.08,
+          "confidence": 0.998
+        },
+        {
+          "text": "define",
+          "start": 25.08,
+          "end": 25.36,
+          "confidence": 0.9995
+        },
+        {
+          "text": "um",
+          "start": 25.36,
+          "end": 25.56,
+          "confidence": 1.0
+        },
+        {
+          "text": "escopo.",
+          "start": 25.56,
+          "end": 26.16,
+          "confidence": 1.0
+        }
+      ]
+    },
+    {
+      "words": [
+        {
+          "text": "Definir",
+          "start": 26.16,
+          "end": 27.44,
+          "confidence": 0.9722
+        },
+        {
+          "text": "um",
+          "start": 27.44,
+          "end": 27.56,
+          "confidence": 0.9985
+        },
+        {
+          "text": "escopo",
+          "start": 27.56,
+          "end": 28.08,
+          "confidence": 0.9922
+        },
+        {
+          "text": "significa",
+          "start": 28.08,
+          "end": 28.36,
+          "confidence": 0.9912
+        },
+        {
+          "text": "que",
+          "start": 28.36,
+          "end": 28.82,
+          "confidence": 0.9995
+        },
+        {
+          "text": "tudo",
+          "start": 28.82,
+          "end": 29.2,
+          "confidence": 0.998
+        },
+        {
+          "text": "o",
+          "start": 29.2,
+          "end": 29.38,
+          "confidence": 0.9058
+        },
+        {
+          "text": "que",
+          "start": 29.38,
+          "end": 29.5,
+          "confidence": 0.9995
+        },
+        {
+          "text": "executamos",
+          "start": 29.5,
+          "end": 30.12,
+          "confidence": 0.9995
+        },
+        {
+          "text": "entre",
+          "start": 30.12,
+          "end": 30.5,
+          "confidence": 0.9985
+        },
+        {
+          "text": "as",
+          "start": 30.5,
+          "end": 30.66,
+          "confidence": 0.999
+        },
+        {
+          "text": "chaves",
+          "start": 30.66,
+          "end": 31.14,
+          "confidence": 0.998
+        },
+        {
+          "text": "só",
+          "start": 31.14,
+          "end": 31.54,
+          "confidence": 0.9897
+        },
+        {
+          "text": "existe",
+          "start": 31.54,
+          "end": 31.88,
+          "confidence": 0.9995
+        },
+        {
+          "text": "ali.",
+          "start": 31.88,
+          "end": 32.26,
+          "confidence": 0.9976
+        }
+      ]
+    },
+    {
+      "words": [
+        {
+          "text": "Igual",
+          "start": 32.96,
+          "end": 33.66,
+          "confidence": 0.999
+        },
+        {
+          "text": "o",
+          "start": 33.66,
+          "end": 33.78,
+          "confidence": 0.9648
+        },
+        {
+          "text": "famoso",
+          "start": 33.78,
+          "end": 34.12,
+          "confidence": 1.0
+        },
+        {
+          "text": "ditado,",
+          "start": 34.12,
+          "end": 34.76,
+          "confidence": 1.0
+        },
+        {
+          "text": "o",
+          "start": 34.84,
+          "end": 35.22,
+          "confidence": 0.9897
+        },
+        {
+          "text": "que",
+          "start": 35.22,
+          "end": 35.32,
+          "confidence": 1.0
+        },
+        {
+          "text": "acontece",
+          "start": 35.32,
+          "end": 35.78,
+          "confidence": 1.0
+        },
+        {
+          "text": "em",
+          "start": 35.78,
+          "end": 36.0,
+          "confidence": 1.0
+        },
+        {
+          "text": "Vegas,",
+          "start": 36.0,
+          "end": 36.36,
+          "confidence": 0.9966
+        },
+        {
+          "text": "fica",
+          "start": 36.5,
+          "end": 37.02,
+          "confidence": 1.0
+        },
+        {
+          "text": "em",
+          "start": 37.02,
+          "end": 37.2,
+          "confidence": 1.0
+        },
+        {
+          "text": "Vegas.",
+          "start": 37.2,
+          "end": 37.54,
+          "confidence": 1.0
+        }
+      ]
+    },
+    {
+      "words": [
+        {
+          "text": "Movendo",
+          "start": 38.5,
+          "end": 39.2,
+          "confidence": 0.9951
+        },
+        {
+          "text": "adiante,",
+          "start": 39.2,
+          "end": 39.7,
+          "confidence": 1.0
+        },
+        {
+          "text": "definimos",
+          "start": 39.72,
+          "end": 40.44,
+          "confidence": 1.0
+        },
+        {
+          "text": "uma",
+          "start": 40.44,
+          "end": 40.66,
+          "confidence": 1.0
+        },
+        {
+          "text": "variável",
+          "start": 40.66,
+          "end": 41.22,
+          "confidence": 1.0
+        },
+        {
+          "text": "chamada",
+          "start": 41.22,
+          "end": 41.7,
+          "confidence": 1.0
+        },
+        {
+          "text": "body.",
+          "start": 41.7,
+          "end": 42.16,
+          "confidence": 0.8447
+        }
+      ]
+    },
+    {
+      "words": [
+        {
+          "text": "Ela",
+          "start": 42.75,
+          "end": 43.1,
+          "confidence": 0.9995
+        },
+        {
+          "text": "vai",
+          "start": 43.1,
+          "end": 43.3,
+          "confidence": 1.0
+        },
+        {
+          "text": "receber",
+          "start": 43.3,
+          "end": 43.66,
+          "confidence": 1.0
+        },
+        {
+          "text": "o",
+          "start": 43.66,
+          "end": 44.0,
+          "confidence": 1.0
+        },
+        {
+          "text": "conteúdo",
+          "start": 44.0,
+          "end": 44.52,
+          "confidence": 1.0
+        },
+        {
+          "text": "da",
+          "start": 44.52,
+          "end": 44.82,
+          "confidence": 0.9995
+        },
+        {
+          "text": "nossa",
+          "start": 44.82,
+          "end": 45.0,
+          "confidence": 1.0
+        },
+        {
+          "text": "view.",
+          "start": 45.0,
+          "end": 45.26,
+          "confidence": 0.9482
+        }
+      ]
+    },
+    {
+      "words": [
+        {
+          "text": "As",
+          "start": 46.03,
+          "end": 46.38,
+          "confidence": 1.0
+        },
+        {
+          "text": "variáveis",
+          "start": 46.38,
+          "end": 46.94,
+          "confidence": 1.0
+        },
+        {
+          "text": "no",
+          "start": 46.94,
+          "end": 47.12,
+          "confidence": 0.999
+        },
+        {
+          "text": "Swift",
+          "start": 47.12,
+          "end": 47.4,
+          "confidence": 0.9971
+        },
+        {
+          "text": "são",
+          "start": 47.4,
+          "end": 47.72,
+          "confidence": 1.0
+        },
+        {
+          "text": "definidas",
+          "start": 47.72,
+          "end": 48.24,
+          "confidence": 1.0
+        },
+        {
+          "text": "utilizando",
+          "start": 48.24,
+          "end": 48.8,
+          "confidence": 0.9995
+        },
+        {
+          "text": "a",
+          "start": 48.8,
+          "end": 48.9,
+          "confidence": 1.0
+        },
+        {
+          "text": "palavra",
+          "start": 48.9,
+          "end": 49.18,
+          "confidence": 1.0
+        },
+        {
+          "text": "reservada",
+          "start": 49.18,
+          "end": 50.0,
+          "confidence": 1.0
+        },
+        {
+          "text": "var.",
+          "start": 50.0,
+          "end": 50.46,
+          "confidence": 0.998
+        }
+      ]
+    },
+    {
+      "words": [
+        {
+          "text": "Neste",
+          "start": 51.12,
+          "end": 51.82,
+          "confidence": 0.998
+        },
+        {
+          "text": "caso,",
+          "start": 51.82,
+          "end": 52.2,
+          "confidence": 1.0
+        },
+        {
+          "text": "a",
+          "start": 52.28,
+          "end": 52.52,
+          "confidence": 1.0
+        },
+        {
+          "text": "herança",
+          "start": 52.52,
+          "end": 52.92,
+          "confidence": 1.0
+        },
+        {
+          "text": "é",
+          "start": 52.92,
+          "end": 53.06,
+          "confidence": 1.0
+        },
+        {
+          "text": "feita",
+          "start": 53.06,
+          "end": 53.4,
+          "confidence": 1.0
+        },
+        {
+          "text": "com",
+          "start": 53.4,
+          "end": 53.58,
+          "confidence": 1.0
+        },
+        {
+          "text": "uma",
+          "start": 53.58,
+          "end": 53.72,
+          "confidence": 1.0
+        },
+        {
+          "text": "palavra",
+          "start": 53.72,
+          "end": 54.02,
+          "confidence": 1.0
+        },
+        {
+          "text": "reservada",
+          "start": 54.02,
+          "end": 54.66,
+          "confidence": 1.0
+        },
+        {
+          "text": "diferente,",
+          "start": 54.66,
+          "end": 55.1,
+          "confidence": 0.9995
+        }
+      ]
+    },
+    {
+      "words": [
+        {
+          "text": "a",
+          "start": 55.42,
+          "end": 55.72,
+          "confidence": 0.998
+        },
+        {
+          "text": "script.",
+          "start": 55.72,
+          "end": 56.14,
+          "confidence": 0.0341
+        }
+      ]
+    },
+    {
+      "words": [
+        {
+          "text": "Under",
+          "start": 56.16,
+          "end": 56.44,
+          "confidence": 0.0
+        },
+        {
+          "text": "Under",
+          "start": 56.44,
+          "end": 57.82,
+          "confidence": 0.0003
+        },
+        {
+          "text": "Under",
+          "start": 57.82,
+          "end": 58.22,
+          "confidence": 0.0038
+        },
+        {
+          "text": "Under",
+          "start": 58.22,
+          "end": 58.82,
+          "confidence": 0.3345
+        },
+        {
+          "text": "Under",
+          "start": 58.82,
+          "end": 58.96,
+          "confidence": 0.8521
+        },
+        {
+          "text": "Under",
+          "start": 58.96,
+          "end": 60.36,
+          "confidence": 0.9219
+        },
+        {
+          "text": "Under",
+          "start": 60.36,
+          "end": 60.64,
+          "confidence": 0.9507
+        },
+        {
+          "text": "Under",
+          "start": 60.64,
+          "end": 61.64,
+          "confidence": 0.9634
+        },
+        {
+          "text": "Under",
+          "start": 61.64,
+          "end": 62.5,
+          "confidence": 0.9692
+        },
+        {
+          "text": "Under",
+          "start": 62.5,
+          "end": 62.82,
+          "confidence": 0.9722
+        },
+        {
+          "text": "Under",
+          "start": 62.82,
+          "end": 63.0,
+          "confidence": 0.9731
+        },
+        {
+          "text": "Under",
+          "start": 63.0,
+          "end": 63.0,
+          "confidence": 0.9741
+        },
+        {
+          "text": "Under",
+          "start": 63.0,
+          "end": 63.86,
+          "confidence": 0.9746
+        },
+        {
+          "text": "Under",
+          "start": 63.86,
+          "end": 63.86,
+          "confidence": 0.9751
+        },
+        {
+          "text": "Under",
+          "start": 63.86,
+          "end": 64.24,
+          "confidence": 0.9751
+        },
+        {
+          "text": "Under",
+          "start": 64.24,
+          "end": 66.34,
+          "confidence": 0.9751
+        },
+        {
+          "text": "Under",
+          "start": 66.34,
+          "end": 66.34,
+          "confidence": 0.9746
+        },
+        {
+          "text": "Under",
+          "start": 66.34,
+          "end": 66.34,
+          "confidence": 0.9751
+        },
+        {
+          "text": "Under",
+          "start": 66.34,
+          "end": 67.84,
+          "confidence": 0.9751
+        },
+        {
+          "text": "Under",
+          "start": 67.84,
+          "end": 67.84,
+          "confidence": 0.9756
+        },
+        {
+          "text": "Under",
+          "start": 67.84,
+          "end": 67.84,
+          "confidence": 0.9746
+        },
+        {
+          "text": "Under",
+          "start": 67.84,
+          "end": 69.8,
+          "confidence": 0.9751
+        },
+        {
+          "text": "Under",
+          "start": 69.8,
+          "end": 70.98,
+          "confidence": 0.9746
+        },
+        {
+          "text": "Under",
+          "start": 70.98,
+          "end": 70.98,
+          "confidence": 0.9751
+        },
+        {
+          "text": "Under",
+          "start": 70.98,
+          "end": 70.98,
+          "confidence": 0.9746
+        },
+        {
+          "text": "Under",
+          "start": 70.98,
+          "end": 70.98,
+          "confidence": 0.9746
+        },
+        {
+          "text": "Under",
+          "start": 70.98,
+          "end": 70.98,
+          "confidence": 0.9746
+        },
+        {
+          "text": "Under",
+          "start": 70.98,
+          "end": 70.98,
+          "confidence": 0.9746
+        },
+        {
+          "text": "Under",
+          "start": 70.98,
+          "end": 70.98,
+          "confidence": 0.9746
+        },
+        {
+          "text": "Under",
+          "start": 70.98,
+          "end": 70.98,
+          "confidence": 0.9751
+        },
+        {
+          "text": "Under",
+          "start": 70.98,
+          "end": 70.98,
+          "confidence": 0.9746
+        },
+        {
+          "text": "Under",
+          "start": 70.98,
+          "end": 71.02,
+          "confidence": 0.9741
+        },
+        {
+          "text": "Under",
+          "start": 71.02,
+          "end": 71.02,
+          "confidence": 0.9741
+        },
+        {
+          "text": "Under",
+          "start": 71.02,
+          "end": 71.02,
+          "confidence": 0.9741
+        },
+        {
+          "text": "Under",
+          "start": 71.02,
+          "end": 72.48,
+          "confidence": 0.9746
+        },
+        {
+          "text": "Under",
+          "start": 72.48,
+          "end": 74.04,
+          "confidence": 0.9741
+        },
+        {
+          "text": "Under",
+          "start": 74.04,
+          "end": 74.04,
+          "confidence": 0.9746
+        },
+        {
+          "text": "Under",
+          "start": 74.04,
+          "end": 74.04,
+          "confidence": 0.9746
+        },
+        {
+          "text": "Under",
+          "start": 74.04,
+          "end": 74.04,
+          "confidence": 0.9746
+        },
+        {
+          "text": "Under",
+          "start": 74.04,
+          "end": 74.04,
+          "confidence": 0.9746
+        },
+        {
+          "text": "Under",
+          "start": 74.04,
+          "end": 74.04,
+          "confidence": 0.9746
+        },
+        {
+          "text": "Under",
+          "start": 74.04,
+          "end": 74.04,
+          "confidence": 0.9741
+        },
+        {
+          "text": "Under",
+          "start": 74.04,
+          "end": 74.04,
+          "confidence": 0.9746
+        },
+        {
+          "text": "Under",
+          "start": 74.04,
+          "end": 74.04,
+          "confidence": 0.9746
+        },
+        {
+          "text": "Under",
+          "start": 74.04,
+          "end": 74.04,
+          "confidence": 0.9746
+        },
+        {
+          "text": "Under",
+          "start": 74.04,
+          "end": 74.04,
+          "confidence": 0.9751
+        },
+        {
+          "text": "Under",
+          "start": 74.04,
+          "end": 74.04,
+          "confidence": 0.9751
+        },
+        {
+          "text": "Under",
+          "start": 74.04,
+          "end": 74.04,
+          "confidence": 0.9751
+        },
+        {
+          "text": "Under",
+          "start": 74.04,
+          "end": 74.04,
+          "confidence": 0.9751
+        },
+        {
+          "text": "Under",
+          "start": 74.04,
+          "end": 74.04,
+          "confidence": 0.9751
+        },
+        {
+          "text": "Under",
+          "start": 74.04,
+          "end": 74.04,
+          "confidence": 0.9751
+        },
+        {
+          "text": "Under",
+          "start": 74.04,
+          "end": 74.06,
+          "confidence": 0.9751
+        },
+        {
+          "text": "Under",
+          "start": 74.06,
+          "end": 74.06,
+          "confidence": 0.9751
+        },
+        {
+          "text": "Under",
+          "start": 74.06,
+          "end": 74.06,
+          "confidence": 0.9756
+        },
+        {
+          "text": "Under",
+          "start": 74.06,
+          "end": 74.06,
+          "confidence": 0.9751
+        },
+        {
+          "text": "Under",
+          "start": 74.06,
+          "end": 74.06,
+          "confidence": 0.9761
+        },
+        {
+          "text": "Under",
+          "start": 74.06,
+          "end": 74.06,
+          "confidence": 0.9756
+        },
+        {
+          "text": "Under",
+          "start": 74.06,
+          "end": 74.06,
+          "confidence": 0.9761
+        },
+        {
+          "text": "Under",
+          "start": 74.06,
+          "end": 74.06,
+          "confidence": 0.9751
+        },
+        {
+          "text": "Under",
+          "start": 74.06,
+          "end": 74.06,
+          "confidence": 0.9761
+        },
+        {
+          "text": "Under",
+          "start": 74.06,
+          "end": 74.48,
+          "confidence": 0.9756
+        },
+        {
+          "text": "Under",
+          "start": 74.48,
+          "end": 74.48,
+          "confidence": 0.9756
+        },
+        {
+          "text": "Under",
+          "start": 74.48,
+          "end": 74.48,
+          "confidence": 0.9756
+        },
+        {
+          "text": "Under",
+          "start": 74.48,
+          "end": 74.48,
+          "confidence": 0.9756
+        },
+        {
+          "text": "Under",
+          "start": 74.48,
+          "end": 74.48,
+          "confidence": 0.9756
+        },
+        {
+          "text": "Under",
+          "start": 74.48,
+          "end": 74.48,
+          "confidence": 0.9761
+        },
+        {
+          "text": "Under",
+          "start": 74.48,
+          "end": 74.48,
+          "confidence": 0.9756
+        },
+        {
+          "text": "Under",
+          "start": 74.48,
+          "end": 74.48,
+          "confidence": 0.9761
+        },
+        {
+          "text": "Under",
+          "start": 74.48,
+          "end": 74.48,
+          "confidence": 0.9756
+        },
+        {
+          "text": "Under",
+          "start": 74.48,
+          "end": 74.48,
+          "confidence": 0.9756
+        },
+        {
+          "text": "Under",
+          "start": 74.48,
+          "end": 74.48,
+          "confidence": 0.9761
+        },
+        {
+          "text": "Under",
+          "start": 74.48,
+          "end": 74.48,
+          "confidence": 0.9761
+        },
+        {
+          "text": "Under",
+          "start": 74.48,
+          "end": 74.48,
+          "confidence": 0.9756
+        },
+        {
+          "text": "Under",
+          "start": 74.48,
+          "end": 74.48,
+          "confidence": 0.9766
+        },
+        {
+          "text": "Under",
+          "start": 74.48,
+          "end": 74.48,
+          "confidence": 0.9761
+        },
+        {
+          "text": "Under",
+          "start": 74.48,
+          "end": 74.48,
+          "confidence": 0.9766
+        },
+        {
+          "text": "Under",
+          "start": 74.48,
+          "end": 74.48,
+          "confidence": 0.9761
+        },
+        {
+          "text": "Under",
+          "start": 74.48,
+          "end": 74.48,
+          "confidence": 0.9761
+        },
+        {
+          "text": "Under",
+          "start": 74.48,
+          "end": 74.48,
+          "confidence": 0.9766
+        },
+        {
+          "text": "Under",
+          "start": 74.48,
+          "end": 74.48,
+          "confidence": 0.9766
+        },
+        {
+          "text": "Under",
+          "start": 74.48,
+          "end": 74.48,
+          "confidence": 0.9766
+        },
+        {
+          "text": "Under",
+          "start": 74.48,
+          "end": 74.48,
+          "confidence": 0.9766
+        },
+        {
+          "text": "Under",
+          "start": 74.48,
+          "end": 74.48,
+          "confidence": 0.9771
+        },
+        {
+          "text": "Under",
+          "start": 74.48,
+          "end": 74.48,
+          "confidence": 0.9766
+        },
+        {
+          "text": "Under",
+          "start": 74.48,
+          "end": 74.5,
+          "confidence": 0.9771
+        },
+        {
+          "text": "Under",
+          "start": 74.5,
+          "end": 74.54,
+          "confidence": 0.9771
+        },
+        {
+          "text": "Under",
+          "start": 74.54,
+          "end": 74.54,
+          "confidence": 0.9771
+        },
+        {
+          "text": "Under",
+          "start": 74.54,
+          "end": 74.54,
+          "confidence": 0.9771
+        },
+        {
+          "text": "Under",
+          "start": 74.54,
+          "end": 74.54,
+          "confidence": 0.9766
+        },
+        {
+          "text": "Under",
+          "start": 74.54,
+          "end": 74.64,
+          "confidence": 0.9771
+        },
+        {
+          "text": "Under",
+          "start": 74.64,
+          "end": 74.64,
+          "confidence": 0.9771
+        },
+        {
+          "text": "Under",
+          "start": 74.64,
+          "end": 74.64,
+          "confidence": 0.9771
+        },
+        {
+          "text": "Under",
+          "start": 74.64,
+          "end": 74.64,
+          "confidence": 0.9771
+        },
+        {
+          "text": "Under",
+          "start": 74.64,
+          "end": 74.64,
+          "confidence": 0.9775
+        },
+        {
+          "text": "Under",
+          "start": 74.64,
+          "end": 74.64,
+          "confidence": 0.9771
+        },
+        {
+          "text": "Under",
+          "start": 74.64,
+          "end": 74.64,
+          "confidence": 0.9775
+        },
+        {
+          "text": "Under",
+          "start": 74.64,
+          "end": 74.64,
+          "confidence": 0.9771
+        },
+        {
+          "text": "Under",
+          "start": 74.64,
+          "end": 74.64,
+          "confidence": 0.9771
+        },
+        {
+          "text": "Under",
+          "start": 74.64,
+          "end": 74.74,
+          "confidence": 0.9771
+        },
+        {
+          "text": "Under",
+          "start": 74.74,
+          "end": 74.74,
+          "confidence": 0.9775
+        },
+        {
+          "text": "Under",
+          "start": 74.74,
+          "end": 74.74,
+          "confidence": 0.9771
+        },
+        {
+          "text": "Under",
+          "start": 74.74,
+          "end": 74.74,
+          "confidence": 0.9775
+        },
+        {
+          "text": "Under",
+          "start": 74.74,
+          "end": 74.74,
+          "confidence": 0.9775
+        },
+        {
+          "text": "Under",
+          "start": 74.74,
+          "end": 74.74,
+          "confidence": 0.9771
+        },
+        {
+          "text": "Under",
+          "start": 74.74,
+          "end": 74.74,
+          "confidence": 0.9775
+        },
+        {
+          "text": "Under",
+          "start": 74.74,
+          "end": 74.74,
+          "confidence": 0.978
+        },
+        {
+          "text": "Under",
+          "start": 74.74,
+          "end": 74.74,
+          "confidence": 0.9766
+        },
+        {
+          "text": "Under",
+          "start": 74.74,
+          "end": 74.74,
+          "confidence": 0.9766
+        },
+        {
+          "text": "Under",
+          "start": 74.74,
+          "end": 74.74,
+          "confidence": 0.9771
+        },
+        {
+          "text": "Under",
+          "start": 74.74,
+          "end": 74.74,
+          "confidence": 0.9771
+        },
+        {
+          "text": "Under",
+          "start": 74.74,
+          "end": 74.74,
+          "confidence": 0.9775
+        },
+        {
+          "text": "Under",
+          "start": 74.74,
+          "end": 74.74,
+          "confidence": 0.9771
+        },
+        {
+          "text": "Under",
+          "start": 74.74,
+          "end": 74.74,
+          "confidence": 0.9771
+        },
+        {
+          "text": "Under",
+          "start": 74.74,
+          "end": 75.08,
+          "confidence": 0.9771
+        },
+        {
+          "text": "Under",
+          "start": 75.08,
+          "end": 75.08,
+          "confidence": 0.9775
+        },
+        {
+          "text": "Under",
+          "start": 75.08,
+          "end": 75.08,
+          "confidence": 0.9766
+        },
+        {
+          "text": "Under",
+          "start": 75.08,
+          "end": 75.08,
+          "confidence": 0.9771
+        },
+        {
+          "text": "Under",
+          "start": 75.08,
+          "end": 78.74,
+          "confidence": 0.9766
+        },
+        {
+          "text": "Under",
+          "start": 78.74,
+          "end": 78.74,
+          "confidence": 0.9771
+        },
+        {
+          "text": "Under",
+          "start": 78.74,
+          "end": 78.74,
+          "confidence": 0.9766
+        },
+        {
+          "text": "Under",
+          "start": 78.74,
+          "end": 78.74,
+          "confidence": 0.9771
+        },
+        {
+          "text": "Under",
+          "start": 78.74,
+          "end": 78.74,
+          "confidence": 0.9771
+        },
+        {
+          "text": "Under",
+          "start": 78.74,
+          "end": 78.74,
+          "confidence": 0.9761
+        },
+        {
+          "text": "Under",
+          "start": 78.74,
+          "end": 78.74,
+          "confidence": 0.9766
+        },
+        {
+          "text": "Under",
+          "start": 78.74,
+          "end": 78.74,
+          "confidence": 0.9756
+        },
+        {
+          "text": "Under",
+          "start": 78.74,
+          "end": 78.74,
+          "confidence": 0.9761
+        },
+        {
+          "text": "Under",
+          "start": 78.74,
+          "end": 78.74,
+          "confidence": 0.9766
+        },
+        {
+          "text": "Under",
+          "start": 78.74,
+          "end": 78.74,
+          "confidence": 0.9756
+        },
+        {
+          "text": "Under",
+          "start": 78.74,
+          "end": 78.74,
+          "confidence": 0.9761
+        },
+        {
+          "text": "Under",
+          "start": 78.74,
+          "end": 78.74,
+          "confidence": 0.9761
+        },
+        {
+          "text": "Under",
+          "start": 78.74,
+          "end": 78.74,
+          "confidence": 0.9751
+        },
+        {
+          "text": "Under",
+          "start": 78.74,
+          "end": 78.74,
+          "confidence": 0.9756
+        },
+        {
+          "text": "Under",
+          "start": 78.74,
+          "end": 78.74,
+          "confidence": 0.9751
+        },
+        {
+          "text": "Under",
+          "start": 78.74,
+          "end": 78.74,
+          "confidence": 0.9746
+        },
+        {
+          "text": "Under",
+          "start": 78.74,
+          "end": 78.74,
+          "confidence": 0.9751
+        },
+        {
+          "text": "Under",
+          "start": 78.74,
+          "end": 78.78,
+          "confidence": 0.9746
+        },
+        {
+          "text": "Under",
+          "start": 78.78,
+          "end": 78.78,
+          "confidence": 0.9751
+        },
+        {
+          "text": "Under",
+          "start": 78.78,
+          "end": 78.78,
+          "confidence": 0.9741
+        },
+        {
+          "text": "Under",
+          "start": 78.78,
+          "end": 78.78,
+          "confidence": 0.9746
+        },
+        {
+          "text": "Under",
+          "start": 78.78,
+          "end": 78.78,
+          "confidence": 0.9741
+        },
+        {
+          "text": "Under",
+          "start": 78.78,
+          "end": 78.78,
+          "confidence": 0.9741
+        },
+        {
+          "text": "Under",
+          "start": 78.78,
+          "end": 78.78,
+          "confidence": 0.9736
+        },
+        {
+          "text": "Under",
+          "start": 78.78,
+          "end": 78.92,
+          "confidence": 0.9731
+        },
+        {
+          "text": "Under",
+          "start": 78.92,
+          "end": 79.1,
+          "confidence": 0.9727
+        },
+        {
+          "text": "Under",
+          "start": 79.1,
+          "end": 79.1,
+          "confidence": 0.9736
+        },
+        {
+          "text": "Under",
+          "start": 79.1,
+          "end": 79.1,
+          "confidence": 0.9727
+        },
+        {
+          "text": "Under",
+          "start": 79.1,
+          "end": 79.1,
+          "confidence": 0.9722
+        },
+        {
+          "text": "Under",
+          "start": 79.1,
+          "end": 79.1,
+          "confidence": 0.9727
+        },
+        {
+          "text": "Under",
+          "start": 79.1,
+          "end": 79.1,
+          "confidence": 0.9717
+        },
+        {
+          "text": "Under",
+          "start": 79.1,
+          "end": 79.1,
+          "confidence": 0.9722
+        },
+        {
+          "text": "Under",
+          "start": 79.1,
+          "end": 79.1,
+          "confidence": 0.9717
+        },
+        {
+          "text": "Under",
+          "start": 79.1,
+          "end": 79.1,
+          "confidence": 0.9707
+        },
+        {
+          "text": "Under",
+          "start": 79.1,
+          "end": 79.1,
+          "confidence": 0.9697
+        },
+        {
+          "text": "Under",
+          "start": 79.1,
+          "end": 79.1,
+          "confidence": 0.9707
+        },
+        {
+          "text": "Under",
+          "start": 79.1,
+          "end": 79.1,
+          "confidence": 0.9702
+        },
+        {
+          "text": "Under",
+          "start": 79.1,
+          "end": 79.1,
+          "confidence": 0.9697
+        },
+        {
+          "text": "Under",
+          "start": 79.1,
+          "end": 79.1,
+          "confidence": 0.9697
+        },
+        {
+          "text": "Under",
+          "start": 79.1,
+          "end": 79.1,
+          "confidence": 0.9683
+        },
+        {
+          "text": "Under",
+          "start": 79.1,
+          "end": 79.1,
+          "confidence": 0.9688
+        },
+        {
+          "text": "Under",
+          "start": 79.1,
+          "end": 79.1,
+          "confidence": 0.9688
+        },
+        {
+          "text": "Under",
+          "start": 79.1,
+          "end": 79.1,
+          "confidence": 0.9678
+        },
+        {
+          "text": "Under",
+          "start": 79.1,
+          "end": 79.1,
+          "confidence": 0.9668
+        },
+        {
+          "text": "Under",
+          "start": 79.1,
+          "end": 79.1,
+          "confidence": 0.9668
+        },
+        {
+          "text": "Under",
+          "start": 79.1,
+          "end": 79.1,
+          "confidence": 0.9673
+        },
+        {
+          "text": "Under",
+          "start": 79.1,
+          "end": 79.1,
+          "confidence": 0.9668
+        },
+        {
+          "text": "Under",
+          "start": 79.1,
+          "end": 79.1,
+          "confidence": 0.9658
+        },
+        {
+          "text": "Under",
+          "start": 79.1,
+          "end": 79.42,
+          "confidence": 0.9644
+        },
+        {
+          "text": "Under",
+          "start": 79.42,
+          "end": 79.42,
+          "confidence": 0.9644
+        },
+        {
+          "text": "Under",
+          "start": 79.42,
+          "end": 79.42,
+          "confidence": 0.9653
+        },
+        {
+          "text": "Under",
+          "start": 79.42,
+          "end": 79.42,
+          "confidence": 0.9634
+        },
+        {
+          "text": "Under",
+          "start": 79.42,
+          "end": 79.42,
+          "confidence": 0.9629
+        },
+        {
+          "text": "Under",
+          "start": 79.42,
+          "end": 79.42,
+          "confidence": 0.9609
+        },
+        {
+          "text": "Under",
+          "start": 79.42,
+          "end": 79.42,
+          "confidence": 0.9614
+        },
+        {
+          "text": "Under",
+          "start": 79.42,
+          "end": 79.86,
+          "confidence": 0.9609
+        },
+        {
+          "text": "Under",
+          "start": 79.86,
+          "end": 79.86,
+          "confidence": 0.9609
+        },
+        {
+          "text": "Under",
+          "start": 79.86,
+          "end": 79.86,
+          "confidence": 0.9604
+        },
+        {
+          "text": "Under",
+          "start": 79.86,
+          "end": 79.86,
+          "confidence": 0.9604
+        },
+        {
+          "text": "Under",
+          "start": 79.86,
+          "end": 79.86,
+          "confidence": 0.9585
+        },
+        {
+          "text": "Under",
+          "start": 79.86,
+          "end": 79.86,
+          "confidence": 0.959
+        },
+        {
+          "text": "Under",
+          "start": 79.86,
+          "end": 79.86,
+          "confidence": 0.9585
+        },
+        {
+          "text": "Under",
+          "start": 79.86,
+          "end": 79.86,
+          "confidence": 0.9565
+        },
+        {
+          "text": "Under",
+          "start": 79.86,
+          "end": 79.86,
+          "confidence": 0.9575
+        },
+        {
+          "text": "Under",
+          "start": 79.86,
+          "end": 79.86,
+          "confidence": 0.9556
+        },
+        {
+          "text": "Under",
+          "start": 79.86,
+          "end": 79.86,
+          "confidence": 0.9541
+        },
+        {
+          "text": "Under",
+          "start": 79.86,
+          "end": 79.86,
+          "confidence": 0.9531
+        },
+        {
+          "text": "Under",
+          "start": 79.86,
+          "end": 79.86,
+          "confidence": 0.9546
+        },
+        {
+          "text": "Under",
+          "start": 79.86,
+          "end": 79.86,
+          "confidence": 0.9526
+        },
+        {
+          "text": "Under",
+          "start": 79.86,
+          "end": 79.86,
+          "confidence": 0.9526
+        },
+        {
+          "text": "Under",
+          "start": 79.86,
+          "end": 79.86,
+          "confidence": 0.9507
+        },
+        {
+          "text": "Under",
+          "start": 79.86,
+          "end": 79.86,
+          "confidence": 0.9517
+        },
+        {
+          "text": "Under",
+          "start": 79.86,
+          "end": 79.86,
+          "confidence": 0.9492
+        },
+        {
+          "text": "Under",
+          "start": 79.86,
+          "end": 79.86,
+          "confidence": 0.9492
+        },
+        {
+          "text": "Under",
+          "start": 79.86,
+          "end": 79.86,
+          "confidence": 0.9468
+        },
+        {
+          "text": "Under",
+          "start": 79.86,
+          "end": 79.86,
+          "confidence": 0.9468
+        },
+        {
+          "text": "Under",
+          "start": 79.86,
+          "end": 79.86,
+          "confidence": 0.9453
+        },
+        {
+          "text": "Under",
+          "start": 79.86,
+          "end": 79.86,
+          "confidence": 0.9443
+        },
+        {
+          "text": "Under",
+          "start": 79.86,
+          "end": 79.86,
+          "confidence": 0.9429
+        },
+        {
+          "text": "Under",
+          "start": 79.86,
+          "end": 79.86,
+          "confidence": 0.9419
+        },
+        {
+          "text": "Under",
+          "start": 79.86,
+          "end": 79.86,
+          "confidence": 0.939
+        },
+        {
+          "text": "Under",
+          "start": 79.86,
+          "end": 79.86,
+          "confidence": 0.939
+        },
+        {
+          "text": "Under",
+          "start": 79.86,
+          "end": 79.86,
+          "confidence": 0.9375
+        },
+        {
+          "text": "Under",
+          "start": 79.86,
+          "end": 79.86,
+          "confidence": 0.938
+        },
+        {
+          "text": "Under",
+          "start": 79.86,
+          "end": 79.86,
+          "confidence": 0.937
+        },
+        {
+          "text": "Under",
+          "start": 79.86,
+          "end": 79.86,
+          "confidence": 0.9351
+        },
+        {
+          "text": "Under",
+          "start": 79.86,
+          "end": 79.86,
+          "confidence": 0.9351
+        },
+        {
+          "text": "Under",
+          "start": 79.86,
+          "end": 79.86,
+          "confidence": 0.9316
+        },
+        {
+          "text": "Under",
+          "start": 79.86,
+          "end": 79.86,
+          "confidence": 0.9321
+        },
+        {
+          "text": "Under",
+          "start": 79.86,
+          "end": 79.86,
+          "confidence": 0.9282
+        },
+        {
+          "text": "Under",
+          "start": 79.86,
+          "end": 79.86,
+          "confidence": 0.9263
+        },
+        {
+          "text": "Under",
+          "start": 79.86,
+          "end": 79.86,
+          "confidence": 0.9243
+        },
+        {
+          "text": "Under",
+          "start": 79.86,
+          "end": 79.86,
+          "confidence": 0.9238
+        },
+        {
+          "text": "Under",
+          "start": 79.86,
+          "end": 79.86,
+          "confidence": 0.9199
+        },
+        {
+          "text": "Under",
+          "start": 79.86,
+          "end": 79.86,
+          "confidence": 0.9189
+        },
+        {
+          "text": "Under",
+          "start": 79.86,
+          "end": 79.86,
+          "confidence": 0.917
+        },
+        {
+          "text": "Under",
+          "start": 79.86,
+          "end": 79.86,
+          "confidence": 0.9131
+        },
+        {
+          "text": "Under",
+          "start": 79.86,
+          "end": 79.86,
+          "confidence": 0.9141
+        },
+        {
+          "text": "Under",
+          "start": 79.86,
+          "end": 79.86,
+          "confidence": 0.9111
+        },
+        {
+          "text": "Under",
+          "start": 79.86,
+          "end": 79.86,
+          "confidence": 0.9062
+        },
+        {
+          "text": "Under",
+          "start": 79.86,
+          "end": 79.86,
+          "confidence": 0.9082
+        },
+        {
+          "text": "Under",
+          "start": 79.86,
+          "end": 79.88,
+          "confidence": 0.9062
+        },
+        {
+          "text": "Under",
+          "start": 79.88,
+          "end": 79.88,
+          "confidence": 0.9004
+        },
+        {
+          "text": "Under",
+          "start": 79.88,
+          "end": 79.88,
+          "confidence": 0.8989
+        },
+        {
+          "text": "Under",
+          "start": 79.88,
+          "end": 80.54,
+          "confidence": 0.895
+        }
+      ]
+    },
+    {
+      "words": [
+        {
+          "text": "que",
+          "start": 80.54,
+          "end": 80.8,
+          "confidence": 0.4475
+        },
+        {
+          "text": "pega",
+          "start": 80.8,
+          "end": 81.24,
+          "confidence": 0.9702
+        },
+        {
+          "text": "essa",
+          "start": 81.24,
+          "end": 81.5,
+          "confidence": 0.9146
+        },
+        {
+          "text": "imagem",
+          "start": 81.5,
+          "end": 81.9,
+          "confidence": 0.9976
+        },
+        {
+          "text": "e",
+          "start": 81.9,
+          "end": 82.32,
+          "confidence": 0.9688
+        },
+        {
+          "text": "a",
+          "start": 82.32,
+          "end": 82.48,
+          "confidence": 0.9541
+        },
+        {
+          "text": "recorta,",
+          "start": 82.48,
+          "end": 83.32,
+          "confidence": 0.9258
+        },
+        {
+          "text": "clipe,",
+          "start": 83.38,
+          "end": 83.9,
+          "confidence": 0.7119
+        },
+        {
+          "text": "usando",
+          "start": 84.0,
+          "end": 84.68,
+          "confidence": 0.9946
+        },
+        {
+          "text": "a",
+          "start": 84.68,
+          "end": 84.9,
+          "confidence": 0.9966
+        },
+        {
+          "text": "forma",
+          "start": 84.9,
+          "end": 85.26,
+          "confidence": 0.9976
+        },
+        {
+          "text": "que",
+          "start": 85.26,
+          "end": 85.44,
+          "confidence": 0.9922
+        },
+        {
+          "text": "você",
+          "start": 85.44,
+          "end": 85.6,
+          "confidence": 0.9941
+        },
+        {
+          "text": "passar",
+          "start": 85.6,
+          "end": 85.92,
+          "confidence": 0.9932
+        },
+        {
+          "text": "como",
+          "start": 85.92,
+          "end": 86.18,
+          "confidence": 0.7402
+        },
+        {
+          "text": "argumento,",
+          "start": 86.18,
+          "end": 86.82,
+          "confidence": 0.9883
+        }
+      ]
+    },
+    {
+      "words": [
+        {
+          "text": "que",
+          "start": 86.82,
+          "end": 87.12,
+          "confidence": 0.9951
+        },
+        {
+          "text": "neste",
+          "start": 87.12,
+          "end": 87.32,
+          "confidence": 0.9336
+        },
+        {
+          "text": "caso",
+          "start": 87.32,
+          "end": 87.72,
+          "confidence": 0.9985
+        },
+        {
+          "text": "é",
+          "start": 87.72,
+          "end": 87.94,
+          "confidence": 0.8843
+        },
+        {
+          "text": "um",
+          "start": 87.94,
+          "end": 88.08,
+          "confidence": 0.9863
+        },
+        {
+          "text": "círculo,",
+          "start": 88.08,
+          "end": 88.54,
+          "confidence": 0.9829
+        },
+        {
+          "text": "circle.",
+          "start": 88.66,
+          "end": 89.12,
+          "confidence": 0.7593
+        }
+      ]
+    },
+    {
+      "words": [
+        {
+          "text": "Tudo",
+          "start": 90.24,
+          "end": 90.54,
+          "confidence": 0.9941
+        },
+        {
+          "text": "o",
+          "start": 90.54,
+          "end": 90.7,
+          "confidence": 0.7842
+        },
+        {
+          "text": "que",
+          "start": 90.7,
+          "end": 90.86,
+          "confidence": 0.9995
+        },
+        {
+          "text": "estiver",
+          "start": 90.86,
+          "end": 91.08,
+          "confidence": 0.999
+        },
+        {
+          "text": "fora",
+          "start": 91.08,
+          "end": 91.6,
+          "confidence": 0.9995
+        },
+        {
+          "text": "do",
+          "start": 91.6,
+          "end": 91.86,
+          "confidence": 0.999
+        },
+        {
+          "text": "círculo",
+          "start": 91.86,
+          "end": 92.26,
+          "confidence": 0.9995
+        },
+        {
+          "text": "fica",
+          "start": 92.26,
+          "end": 92.68,
+          "confidence": 0.9487
+        },
+        {
+          "text": "invisível,",
+          "start": 92.68,
+          "end": 93.56,
+          "confidence": 0.999
+        },
+        {
+          "text": "transparente.",
+          "start": 93.56,
+          "end": 94.46,
+          "confidence": 1.0
+        }
+      ]
+    },
+    {
+      "words": [
+        {
+          "text": "Parabéns!",
+          "start": 95.58,
+          "end": 96.18,
+          "confidence": 0.9907
+        },
+        {
+          "text": "Você",
+          "start": 96.18,
+          "end": 96.52,
+          "confidence": 0.9946
+        },
+        {
+          "text": "criou",
+          "start": 96.52,
+          "end": 96.9,
+          "confidence": 1.0
+        },
+        {
+          "text": "sua",
+          "start": 96.9,
+          "end": 97.0,
+          "confidence": 0.9912
+        },
+        {
+          "text": "primeira",
+          "start": 97.0,
+          "end": 97.48,
+          "confidence": 0.9971
+        },
+        {
+          "text": "classe",
+          "start": 97.48,
+          "end": 98.04,
+          "confidence": 0.9985
+        },
+        {
+          "text": "no",
+          "start": 98.04,
+          "end": 98.24,
+          "confidence": 0.998
+        },
+        {
+          "text": "Swift!",
+          "start": 98.24,
+          "end": 98.5,
+          "confidence": 0.981
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Tutorial: CircleImage SwiftUI</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/themes/prism-tomorrow.min.css">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background: #0d1117;
+      color: #e6edf3;
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 2rem;
+    }
+
+    main {
+      width: 100%;
+      max-width: 760px;
+    }
+
+    h1 {
+      font-size: 1.4rem;
+      font-weight: 600;
+      color: #a5b4fc;
+      margin-bottom: 1.5rem;
+      letter-spacing: -0.01em;
+    }
+
+    /* ── Controls ── */
+    .controls {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      background: #161b22;
+      border: 1px solid #30363d;
+      border-radius: 12px;
+      padding: 1rem 1.25rem;
+      margin-bottom: 1rem;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 0.5rem 1rem;
+      border: none;
+      border-radius: 8px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: opacity 0.15s, transform 0.1s;
+      white-space: nowrap;
+    }
+    .btn:active { transform: scale(0.96); }
+    .btn:disabled { opacity: 0.35; cursor: default; }
+
+    .btn-play    { background: #6366f1; color: #fff; }
+    .btn-play:not(:disabled):hover { background: #4f46e5; }
+
+    .btn-pause   { background: #f59e0b; color: #fff; }
+    .btn-pause:not(:disabled):hover { background: #d97706; }
+
+    .btn-restart { background: #374151; color: #e5e7eb; }
+    .btn-restart:not(:disabled):hover { background: #4b5563; }
+
+    .progress-wrap {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+
+    .progress-track {
+      height: 5px;
+      background: #30363d;
+      border-radius: 9999px;
+      overflow: hidden;
+      cursor: pointer;
+    }
+
+    .progress-fill {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, #6366f1, #a78bfa);
+      border-radius: 9999px;
+      transition: width 0.2s linear;
+    }
+
+    .progress-time {
+      font-size: 0.75rem;
+      color: #6e7681;
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* ── Current word pill ── */
+    .word-pill {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      background: #161b22;
+      border: 1px solid #30363d;
+      border-radius: 8px;
+      padding: 0.55rem 1rem;
+      margin-bottom: 1rem;
+      font-size: 0.875rem;
+      min-height: 2.25rem;
+    }
+
+    .word-pill-label {
+      color: #6366f1;
+      font-weight: 600;
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    .word-pill-text {
+      color: #c9d1d9;
+      font-style: italic;
+    }
+
+    /* ── Code block ── */
+    .code-card {
+      background: #0d1117;
+      border: 1px solid #30363d;
+      border-radius: 12px;
+      overflow: hidden;
+    }
+
+    .code-titlebar {
+      background: #161b22;
+      border-bottom: 1px solid #30363d;
+      padding: 0.6rem 1rem;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .dot { width: 12px; height: 12px; border-radius: 50%; }
+    .dot-r { background: #ff5f57; }
+    .dot-y { background: #febc2e; }
+    .dot-g { background: #28c840; }
+
+    .code-filename {
+      margin-left: 6px;
+      font-size: 0.8rem;
+      color: #6e7681;
+      font-family: monospace;
+    }
+
+    pre[class*="language-"] {
+      margin: 0 !important;
+      border-radius: 0 !important;
+      background: #0d1117 !important;
+      padding: 1.5rem 1.75rem !important;
+      font-size: 1rem !important;
+      line-height: 1.75 !important;
+      overflow-x: auto;
+    }
+
+    code[class*="language-"] {
+      font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, monospace;
+      font-size: 1rem;
+    }
+
+    /* ── Word highlight ── */
+    .wt { border-radius: 3px; }
+
+    .wt.active {
+      background: rgba(251, 191, 36, 0.35);
+      outline: 1px solid rgba(251, 191, 36, 0.55);
+      color: #fff;
+    }
+
+    /* ── Loading state ── */
+    .loading {
+      color: #6e7681;
+      font-size: 0.875rem;
+      padding: 2rem 0;
+      text-align: center;
+    }
+  </style>
+</head>
+
+<body>
+  <main>
+    <h1>Tutorial SwiftUI — CircleImage</h1>
+
+    <div class="controls">
+      <button class="btn btn-play"    id="btnPlay"    onclick="playAudio()">▶ Play</button>
+      <button class="btn btn-pause"   id="btnPause"   onclick="pauseAudio()"   disabled>⏸ Pause</button>
+      <button class="btn btn-restart" id="btnRestart" onclick="restartAudio()">↺ Restart</button>
+
+      <div class="progress-wrap">
+        <div class="progress-track" id="progressTrack" onclick="seekAudio(event)">
+          <div class="progress-fill" id="progressFill"></div>
+        </div>
+        <div class="progress-time" id="progressTime">0:00 / 0:00</div>
+      </div>
+    </div>
+
+    <div class="word-pill">
+      <span class="word-pill-label">Palavra</span>
+      <span class="word-pill-text" id="wordDisplay">—</span>
+    </div>
+
+    <div class="code-card">
+      <div class="code-titlebar">
+        <div class="dot dot-r"></div>
+        <div class="dot dot-y"></div>
+        <div class="dot dot-g"></div>
+        <span class="code-filename">CircleImage.swift</span>
+      </div>
+      <pre class="language-swift"><code class="language-swift" id="codeEl"><span class="loading">Carregando código…</span></code></pre>
+    </div>
+  </main>
+
+  <audio id="audio" src="lecture/audio.wav" preload="auto"></audio>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/prism.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-swift.min.js"></script>
+  <script>
+    const audio       = document.getElementById('audio');
+    const btnPlay     = document.getElementById('btnPlay');
+    const btnPause    = document.getElementById('btnPause');
+    const progressFill = document.getElementById('progressFill');
+    const progressTime = document.getElementById('progressTime');
+    const progressTrack = document.getElementById('progressTrack');
+    const wordDisplay = document.getElementById('wordDisplay');
+    const codeEl      = document.getElementById('codeEl');
+
+    let words = [];       // flat array of {text, start, end}
+    let activeSpan = null;
+
+    /* ── Helpers ── */
+    const fmt = s => {
+      const m = Math.floor(s / 60), sec = Math.floor(s % 60);
+      return `${m}:${sec.toString().padStart(2, '0')}`;
+    };
+
+    const norm = t => t.toLowerCase().replace(/[^a-z0-9]/g, '');
+
+    /* ── Init ── */
+    async function init() {
+      const [codeRes, tsRes] = await Promise.all([
+        fetch('lecture/code.txt'),
+        fetch('lecture/timestamps.json')
+      ]);
+
+      const code = await codeRes.text();
+      const ts   = await tsRes.json();
+
+      words = ts.segments.flatMap(s => s.words);
+
+      // Syntax highlight
+      codeEl.textContent = code;
+      Prism.highlightElement(codeEl);
+
+      // Wrap identifiers in spans for highlighting
+      wrapTokens(codeEl);
+
+      // Autoplay
+      audio.play().catch(() => {});
+    }
+
+    /* ── Wrap each word-like token in a <span class="wt"> ── */
+    function wrapTokens(root) {
+      const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT);
+      const nodes = [];
+      while (walker.nextNode()) nodes.push(walker.currentNode);
+
+      for (const node of nodes) {
+        if (!/[a-zA-Z0-9_]/.test(node.textContent)) continue;
+
+        const frag = document.createDocumentFragment();
+        // Split on identifier boundaries
+        node.textContent.split(/(\b[a-zA-Z_][a-zA-Z0-9_]*\b)/).forEach(part => {
+          if (/^[a-zA-Z_][a-zA-Z0-9_]*$/.test(part)) {
+            const sp = document.createElement('span');
+            sp.className = 'wt';
+            sp.dataset.w = part.toLowerCase();
+            sp.textContent = part;
+            frag.appendChild(sp);
+          } else {
+            frag.appendChild(document.createTextNode(part));
+          }
+        });
+        node.parentNode.replaceChild(frag, node);
+      }
+    }
+
+    /* ── Highlight a word in the code ── */
+    function highlight(wordText) {
+      if (activeSpan) { activeSpan.classList.remove('active'); activeSpan = null; }
+      if (!wordText) return;
+
+      const key = norm(wordText);
+      if (!key) return;
+
+      const match = codeEl.querySelector(`.wt[data-w="${key}"]`);
+      if (match) { match.classList.add('active'); activeSpan = match; }
+    }
+
+    /* ── Audio events ── */
+    audio.addEventListener('timeupdate', () => {
+      const t = audio.currentTime;
+
+      // Progress bar
+      if (audio.duration) {
+        progressFill.style.width = `${(t / audio.duration) * 100}%`;
+        progressTime.textContent = `${fmt(t)} / ${fmt(audio.duration)}`;
+      }
+
+      // Current word — binary search would be nicer but N is small
+      let cur = null;
+      for (const w of words) {
+        if (t >= w.start && t <= w.end) { cur = w; break; }
+      }
+
+      const label = cur ? cur.text.replace(/[.,!?:;]+$/, '') : '—';
+      wordDisplay.textContent = label;
+      highlight(cur ? cur.text : '');
+    });
+
+    audio.addEventListener('loadedmetadata', () => {
+      progressTime.textContent = `0:00 / ${fmt(audio.duration)}`;
+    });
+
+    audio.addEventListener('play',  () => { btnPlay.disabled = true;  btnPause.disabled = false; });
+    audio.addEventListener('pause', () => { btnPlay.disabled = false; btnPause.disabled = true;  });
+    audio.addEventListener('ended', () => {
+      btnPlay.disabled = false; btnPause.disabled = true;
+      highlight(''); wordDisplay.textContent = '—';
+    });
+
+    /* ── Controls ── */
+    const playAudio    = () => audio.play();
+    const pauseAudio   = () => audio.pause();
+    const restartAudio = () => { audio.currentTime = 0; audio.play(); };
+
+    function seekAudio(e) {
+      if (!audio.duration) return;
+      const rect = progressTrack.getBoundingClientRect();
+      audio.currentTime = ((e.clientX - rect.left) / rect.width) * audio.duration;
+    }
+
+    init();
+  </script>
+</body>
+
+</html>
