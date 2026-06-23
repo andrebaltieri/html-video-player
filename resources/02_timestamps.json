@@ -1,0 +1,39 @@
+{
+  "text": "A realidade é bem diferente.",
+  "segments": [
+    {
+      "words": [
+        {
+          "text": "A",
+          "start": 0.0,
+          "end": 0.3,
+          "confidence": 0.748
+        },
+        {
+          "text": "realidade",
+          "start": 0.3,
+          "end": 0.74,
+          "confidence": 0.999
+        },
+        {
+          "text": "é",
+          "start": 0.74,
+          "end": 1.46,
+          "confidence": 0.999
+        },
+        {
+          "text": "bem",
+          "start": 1.46,
+          "end": 1.78,
+          "confidence": 0.9995
+        },
+        {
+          "text": "diferente.",
+          "start": 1.78,
+          "end": 2.12,
+          "confidence": 1.0
+        }
+      ]
+    }
+  ]
+}

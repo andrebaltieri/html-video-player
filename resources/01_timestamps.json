@@ -1,0 +1,117 @@
+{
+  "text": "A imagem popular do desenvolvedor é a de alguém digitando código o dia todo em uma tela preta.",
+  "segments": [
+    {
+      "words": [
+        {
+          "text": "A",
+          "start": 0.0,
+          "end": 0.28,
+          "confidence": 0.9858
+        },
+        {
+          "text": "imagem",
+          "start": 0.28,
+          "end": 0.68,
+          "confidence": 0.999
+        },
+        {
+          "text": "popular",
+          "start": 0.68,
+          "end": 1.1,
+          "confidence": 0.999
+        },
+        {
+          "text": "do",
+          "start": 1.1,
+          "end": 1.6,
+          "confidence": 0.999
+        },
+        {
+          "text": "desenvolvedor",
+          "start": 1.6,
+          "end": 2.52,
+          "confidence": 0.9985
+        },
+        {
+          "text": "é",
+          "start": 2.52,
+          "end": 2.9,
+          "confidence": 0.9946
+        },
+        {
+          "text": "a",
+          "start": 2.9,
+          "end": 3.0,
+          "confidence": 0.9966
+        },
+        {
+          "text": "de",
+          "start": 3.0,
+          "end": 3.16,
+          "confidence": 1.0
+        },
+        {
+          "text": "alguém",
+          "start": 3.16,
+          "end": 3.34,
+          "confidence": 1.0
+        },
+        {
+          "text": "digitando",
+          "start": 3.34,
+          "end": 4.04,
+          "confidence": 1.0
+        },
+        {
+          "text": "código",
+          "start": 4.04,
+          "end": 4.26,
+          "confidence": 0.8521
+        },
+        {
+          "text": "o",
+          "start": 4.26,
+          "end": 4.72,
+          "confidence": 0.9985
+        },
+        {
+          "text": "dia",
+          "start": 4.72,
+          "end": 5.0,
+          "confidence": 0.999
+        },
+        {
+          "text": "todo",
+          "start": 5.0,
+          "end": 5.36,
+          "confidence": 0.999
+        },
+        {
+          "text": "em",
+          "start": 5.36,
+          "end": 5.74,
+          "confidence": 0.9956
+        },
+        {
+          "text": "uma",
+          "start": 5.74,
+          "end": 5.92,
+          "confidence": 0.9995
+        },
+        {
+          "text": "tela",
+          "start": 5.92,
+          "end": 6.18,
+          "confidence": 0.9995
+        },
+        {
+          "text": "preta.",
+          "start": 6.18,
+          "end": 6.76,
+          "confidence": 1.0
+        }
+      ]
+    }
+  ]
+}

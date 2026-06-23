@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <title>O que um desenvolvedor realmente faz?</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #161616;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            font-family: sans-serif;
+        }
+
+        #video-container {
+            position: relative;
+            width: 960px;
+            max-width: 100%;
+        }
+
+        #main-video {
+            width: 100%;
+            display: block;
+            border-radius: 8px;
+        }
+
+        #controls {
+            display: flex;
+            gap: 16px;
+            justify-content: center;
+            margin-top: 20px;
+        }
+
+        button {
+            background-color: #FAFF4D;
+            color: #161616;
+            border: none;
+            padding: 12px 32px;
+            font-size: 16px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            border-radius: 4px;
+            cursor: pointer;
+            transition: opacity 0.15s;
+        }
+
+        button:hover {
+            opacity: 0.85;
+        }
+
+        button:disabled {
+            opacity: 0.35;
+            cursor: default;
+        }
+    </style>
+</head>
+
+<body>
+    <div id="video-container">
+        <video id="main-video" muted playsinline>
+            <source src="resources/video.mov" type="video/mp4">
+        </video>
+    </div>
+
+    <div id="controls">
+        <button id="btn-play">Play</button>
+        <button id="btn-pause" disabled>Pause</button>
+        <button id="btn-restart">Recomeçar</button>
+    </div>
+
+    <audio id="main-audio">
+        <source src="resources/video.wav" type="audio/wav">
+    </audio>
+
+    <script>
+        const video = document.getElementById('main-video');
+        const audio = document.getElementById('main-audio');
+        const btnPlay = document.getElementById('btn-play');
+        const btnPause = document.getElementById('btn-pause');
+        const btnRestart = document.getElementById('btn-restart');
+
+        function syncAudio() {
+            if (Math.abs(audio.currentTime - video.currentTime) > 0.3) {
+                audio.currentTime = video.currentTime;
+            }
+        }
+
+        function startPlayback() {
+            audio.currentTime = video.currentTime;
+            const vp = video.play();
+            const ap = audio.play();
+            Promise.all([vp, ap]).catch(() => {});
+            btnPlay.disabled = true;
+            btnPause.disabled = false;
+        }
+
+        function pausePlayback() {
+            video.pause();
+            audio.pause();
+            btnPlay.disabled = false;
+            btnPause.disabled = true;
+        }
+
+        function restartPlayback() {
+            video.currentTime = 0;
+            audio.currentTime = 0;
+            startPlayback();
+        }
+
+        video.addEventListener('timeupdate', syncAudio);
+
+        video.addEventListener('ended', () => {
+            audio.pause();
+            btnPlay.disabled = false;
+            btnPause.disabled = true;
+        });
+
+        btnPlay.addEventListener('click', startPlayback);
+        btnPause.addEventListener('click', pausePlayback);
+        btnRestart.addEventListener('click', restartPlayback);
+
+        // Inicia automaticamente ao carregar
+        window.addEventListener('load', () => {
+            startPlayback();
+        });
+    </script>
+</body>
+
+</html>

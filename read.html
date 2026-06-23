@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <title>O que um desenvolvedor realmente faz?</title>
+    <link rel="stylesheet"
+        href="https://explanna.blob.core.windows.net/public/schools/explanna/app/themes/default/css/theme.min.css">
+    <style>
+        body {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+
+        .read-controls {
+            display: flex;
+            gap: 0.75rem;
+            margin: 1.5rem 0;
+        }
+
+        .read-btn {
+            padding: 0.5rem 1.25rem;
+            border: none;
+            border-radius: 6px;
+            font-size: 1rem;
+            cursor: pointer;
+            background: #FAFF4D;
+            color: #161616;
+            font-weight: 600;
+            transition: opacity 0.15s;
+        }
+
+        .read-btn:disabled {
+            opacity: 0.4;
+            cursor: not-allowed;
+        }
+
+        .read-para {
+            line-height: 1.9;
+            font-size: 1.15rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .read-word--active {
+            background: rgba(250, 255, 77, 0.55);
+            border-radius: 3px;
+            padding: 0 2px;
+            margin: 0 -2px;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>O que um desenvolvedor realmente faz?</h1>
+
+    <div class="read-controls">
+        <button id="btnPlay" class="read-btn">▶ Iniciar leitura</button>
+        <button id="btnPause" class="read-btn" disabled>⏸ Pausar</button>
+    </div>
+
+    <main></main>
+
+    <script src="read.js" defer></script>
+</body>
+
+</html>

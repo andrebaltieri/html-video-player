@@ -173,8 +173,14 @@ class SlidePlayer {
 
         // toca o áudio
         audio.play().catch(() => {
-            // autoplay bloqueado; aguarda interação do usuário
-            console.warn(`Slide ${index + 1}: autoplay bloqueado. Clique em qualquer botão para iniciar.`);
+            // autoplay bloqueado: aguarda a primeira interação do usuário e tenta novamente.
+            // o guard `this.current === index` evita tocar o áudio de um slide já abandonado.
+            console.warn(`Slide ${index + 1}: autoplay bloqueado. Aguardando interação.`);
+            const tryPlay = () => {
+                if (this.current === index) audio.play().catch(() => { });
+            };
+            document.addEventListener('click', tryPlay, { once: true });
+            document.addEventListener('keydown', tryPlay, { once: true });
         });
 
         this._updateCounter();
